@@ -1,0 +1,32 @@
+[project]
+name = "amster"
+version = "1.0.0"
+description = "Телеграм-бот опроса для кофейни: имя → отзыв → админу. Первый проект 2021 года, переписанный в 2026."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiogram>=3.34.0",
+    "aiosqlite>=0.22.1",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RET", "C4", "ASYNC"]
+ignore = ["E501"]

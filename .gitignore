@@ -1,0 +1,17 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# секреты и локальные данные
+.env
+*.db
+*.db-wal
+*.db-shm
+*.csv
+
+# ide / os
+.idea/
+.vscode/
+.DS_Store
